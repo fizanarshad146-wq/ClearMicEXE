@@ -1,8 +1,8 @@
-version: 1.0.0
+version: 1.0.1
 files:
-  - url: ClearMic_1.0.0_x64-setup.exe
-    sha512: xtg7+jRg4VI1vyMz323zX6db0ICWWPkWI8JUSqJzICzXsWo72a9N3b3vgJwQ+X7XViiZAjGKUxlYlflktWYpKw==
-    size: 160389734
-path: ClearMic_1.0.0_x64-setup.exe
-sha512: xtg7+jRg4VI1vyMz323zX6db0ICWWPkWI8JUSqJzICzXsWo72a9N3b3vgJwQ+X7XViiZAjGKUxlYlflktWYpKw==
-releaseDate: '2026-12-26T21:30:38.935Z'
+  - url: ClearMic_1.0.1_x64-setup.exe
+    sha512: 36C0X4prTlMuwI4KyNY9xnFZdUQNEW4qvez3AqcqABo5GvLDSEts7qfX80uC8BLFxt19XvvOQTWUCFYGSqX4JQ==
+    size: 160397368
+path: ClearMic_1.0.1_x64-setup.exe
+sha512: 36C0X4prTlMuwI4KyNY9xnFZdUQNEW4qvez3AqcqABo5GvLDSEts7qfX80uC8BLFxt19XvvOQTWUCFYGSqX4JQ==
+releaseDate: '2026-12-28T19:24:38.584Z'
